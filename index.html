@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>SCORM Editor</title>
+<link rel="stylesheet" href="style.css">
+<style id="course-fonts"></style>
+</head>
+<body class="no-project">
+<header id="topbar">
+  <div class="brand">SCORM Editor</div>
+  <select id="project-select" title="Projects stored in this browser"></select>
+  <div id="course-title" class="muted"></div>
+  <div class="spacer"></div>
+  <span id="status" class="muted"></span>
+  <button id="btn-undo" class="needs-project" title="Undo (⌘Z)" disabled>Undo</button>
+  <button id="btn-menu" class="needs-project" title="Menu entries and player options">Menu &amp; player</button>
+  <button id="btn-preview" class="needs-project" title="Open the whole course in the real Storyline player">Preview course</button>
+  <button id="btn-export" class="primary needs-project" title="Download the edited SCORM package">Export SCORM</button>
+  <div class="dropdown">
+    <button id="btn-more" title="More">⋯</button>
+    <div class="dropdown-menu" id="more-menu">
+      <button id="btn-open-zip">Open another zip…</button>
+      <button id="btn-home" class="needs-project">All projects</button>
+      <button id="btn-remove" class="needs-project">Remove this project from the browser…</button>
+    </div>
+  </div>
+</header>
+<section id="welcome"></section>
+<main id="layout">
+  <aside id="slides"></aside>
+  <section id="center">
+    <div id="stage-wrap">
+      <div id="stage-toolbar">
+        <span id="slide-heading"></span>
+        <div class="spacer"></div>
+        <label class="check"><input type="checkbox" id="ghost-toggle" checked> Show objects not yet visible (faded)</label>
+        <button id="btn-preview-slide" title="Open this slide in the real player">▶ Play slide in player</button>
+      </div>
+      <div id="stage-box"><svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg></div>
+    </div>
+    <div id="timeline"></div>
+  </section>
+  <aside id="inspector"></aside>
+</main>
+<div id="drop-overlay"><div>Drop the SCORM .zip to open it</div></div>
+<div id="modal-root"></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

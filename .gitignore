@@ -1,0 +1,8 @@
+# Course material and edits stay on your computer; never commit them.
+*.zip
+*.pptx
+*.pdf
+workspace/
+output/
+.DS_Store
+node_modules/

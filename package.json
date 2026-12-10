@@ -1,0 +1,13 @@
+{
+  "name": "scorm-editor",
+  "version": "2.0.0",
+  "description": "Browser-based editor for Articulate Storyline 360 SCORM packages (static site, no server needed)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
